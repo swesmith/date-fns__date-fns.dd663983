@@ -1,0 +1,10 @@
+# Node.js
+node_modules
+# TypeScript
+/.ts/
+# Dist
+/lib/
+# Secrets
+.env
+.env.*
+!.env.example

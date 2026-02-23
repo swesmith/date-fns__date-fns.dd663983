@@ -1,0 +1,7 @@
+packages:
+  - "."
+  - "test/engines"
+
+onlyBuiltDependencies:
+  - "@swc/core"
+  - esbuild
